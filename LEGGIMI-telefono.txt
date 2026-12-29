@@ -99,3 +99,6 @@ NOVITA' DELLA VERSIONE 1.6
 - Misure dal PC: sul PC, nella scheda della persona, "Rimanda le misure del manichino al telefono": alla sincronizzazione le misure della persona si aggiornano.
 - Prezzo: se sul PC hai messo la spunta "Porta sul telefono il preventivo", nella vista 3D compare "Prezzo" con materiali, lavorazione, IVA e totale. In modalita' cliente si vede solo il prezzo.
 - Foto di riferimento: nella scheda di una persona premi "Aggiungi foto" (macchina fotografica o galleria). Con la sincronizzazione vanno su Drive; sul PC, vicino alla persona, "Usa come riferimento" la mette dietro il manichino.
+- Manichino completo: se sul PC premi "Rimanda le misure del manichino al telefono", la persona porta con se' anche postura e misure professionali. Sul PC "Manichino completo sul PC" lo riprende com'era (con le sole misure cambiate sul telefono).
+- Movimento: se sul PC scegli un movimento nel pacchetto, nella vista 3D compare "Movimento": le pose scorrono avanti e indietro. Toccalo ancora per fermarlo.
+- Documenti: se sul PC metti la spunta ai documenti per il cliente, compare "Documenti" (preventivo, scheda tecnica, biglietto di cura in PDF): li apri o li condividi dal telefono. In modalita' cliente il pulsante e' nascosto.
