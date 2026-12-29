@@ -49,3 +49,9 @@ label.f{display:block;margin:10px 0;font-size:13px;color:var(--dim)}label.f>*{ma
 [hidden]{display:none!important}
 .drv{margin:14px 0;padding:12px;border:1px solid #333;border-radius:12px}.drv h3{margin:0 0 6px;font-size:15px}
 .f input[type=text]{width:100%;box-sizing:border-box;margin-top:4px}
+.tabs{display:flex;gap:6px;padding:10px 14px 0}.tabs button{flex:1;padding:9px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--dim);font-weight:600}.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.plist{display:flex;flex-direction:column;gap:8px;margin-top:10px}.prow{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;cursor:pointer}
+.prow .av{width:42px;height:42px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;flex:none}.prow .nm{font-weight:600}.prow .sb{font-size:12px;color:var(--dim)}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mrow{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--dim)}.mrow input{padding:9px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:16px;width:100%;box-sizing:border-box}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0}.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px}
+.chk{display:flex;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}

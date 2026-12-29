@@ -73,3 +73,11 @@ C) Sul telefono
 D) Uso quotidiano
    PC: "Salva per il telefono". Telefono: ☁. Poi sul PC: "Leggi le note" nella stessa finestra, e
    "Aggiungi alle note della commissione" porta le note di quel progetto nella commissione.
+
+PERSONE (misure e note per ogni persona)
+========================================
+Nella schermata iniziale dell'app c'e' la scheda "Persone". "Nuova persona": scrivi il nome, le misure in
+cm (quelle che hai, le altre lasciale vuote), le note e collega uno o piu' progetti. Premi ☁ per
+mandare tutto su Drive. Sul PC: File > Modello 3D > "Per il telefono" > "Leggi le note": sotto
+"Persone dal telefono" premi "Misure sul manichino" (le misure vanno sul manichino e tra le persone
+salvate) e "Note nella commissione". Le persone collegate al progetto aperto stanno in cima, con la stella.
