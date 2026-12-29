@@ -1,0 +1,40 @@
+HARNESS MOSTRA - app per il telefono (Android, Pixel)
+=====================================================
+E' un'app web (PWA): non si installa da Play Store, si apre dal browser Chrome del telefono
+e si aggiunge alla schermata Home. Non ha account e non manda niente a nessuno: i progetti e
+le note restano nella memoria del telefono.
+
+1) METTERE L'APP SU INTERNET (una sola volta)
+   Serve un indirizzo https. Il modo piu' semplice e gratuito:
+   - Netlify Drop: vai su https://app.netlify.com/drop , trascina questa cartella (quella con
+     index.html e app.js) nella pagina. Ti da' un indirizzo del tipo https://nome.netlify.app .
+     (Per tenerlo ti chiede di creare un account gratuito.)
+   - In alternativa GitHub Pages: crea un repository, carica questi file, attiva Pages nelle
+     impostazioni. L'indirizzo e' https://tuonome.github.io/nomerepo/ .
+   Chi conosce l'indirizzo puo' aprire l'app, ma l'app e' vuota: i tuoi progetti sono solo sul telefono.
+
+2) INSTALLARLA SUL TELEFONO
+   Apri l'indirizzo con Chrome, menu (i tre puntini) > "Installa app" / "Aggiungi a schermata Home".
+   Dopo la prima apertura funziona anche senza rete.
+
+3) PORTARE UN PROGETTO SUL TELEFONO
+   Sul PC, in Harness Studio: File > Modello 3D > "Per il telefono (Harness Mostra)".
+   Scegli le pose e le viste, premi il pulsante: si salva un file .hsm nei Download.
+   Mettilo su Google Drive (o mandalo con un messaggio), poi sul telefono apri l'app, premi
+   "Importa" e scegli il file. Se rimandi lo stesso progetto aggiornato, sostituisce il vecchio e
+   tiene le note.
+
+4) USARLO CON UN CLIENTE
+   - Un dito gira l'harness, due dita zoomano. "Viste" e "Pose" cambiano inquadratura e posa.
+   - "Cliente" (occhio): schermo intero, senza note ne' pulsanti. Per uscire tieni premuto il
+     lucchetto in alto a sinistra per un secondo. Il tasto indietro del telefono e' bloccato.
+
+5) NOTE
+   - Ogni progetto ha le sue note (tasto blocco note), ognuna con il nome della persona.
+   - "Note" nella schermata iniziale: tutte le note raggruppate per persona, con ricerca.
+   - Le note stanno solo nel telefono. Per tenerne una copia usa il pulsante di esportazione
+     (file .txt leggibile o .json per rimetterle in un altro telefono).
+
+6) AGGIORNARE L'APP
+   Quando esce una versione nuova, ricarica nella stessa pagina i nuovi file: l'app si aggiorna
+   da sola alla riapertura successiva con la rete.
