@@ -47,3 +47,5 @@ label.f{display:block;margin:10px 0;font-size:13px;color:var(--dim)}label.f>*{ma
 .spin{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;color:var(--dim);pointer-events:none}
 @media (min-width:700px){#sheet{left:50%;right:auto;width:560px;transform:translateX(-50%)}}
 [hidden]{display:none!important}
+.drv{margin:14px 0;padding:12px;border:1px solid #333;border-radius:12px}.drv h3{margin:0 0 6px;font-size:15px}
+.f input[type=text]{width:100%;box-sizing:border-box;margin-top:4px}

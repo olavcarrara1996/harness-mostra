@@ -38,3 +38,38 @@ le note restano nella memoria del telefono.
 6) AGGIORNARE L'APP
    Quando esce una versione nuova, ricarica nella stessa pagina i nuovi file: l'app si aggiorna
    da sola alla riapertura successiva con la rete.
+
+SINCRONIZZAZIONE CON GOOGLE DRIVE (facoltativa)
+===============================================
+Con la sincronizzazione non devi piu' importare i file a mano: sul PC il pacchetto va nella cartella
+Drive, sul telefono premi il tasto ☁ e l'app scarica i progetti nuovi o aggiornati. Le note scritte sul
+telefono vengono salvate in un file («Harness Mostra note.json») che Harness Studio sul PC legge.
+
+A) Sul PC
+   1. Installa "Google Drive per computer" e accedi con il tuo account Google.
+   2. Dentro "Il mio Drive" crea una cartella chiamata  Harness Mostra  (proprio cosi').
+   3. In Harness Studio: File > Modello 3D > "Per il telefono" > "Scegli la cartella Drive..." e scegli
+      quella cartella. Da ora "Salva per il telefono" mette il file li'.
+
+B) Una volta sola: creare l'ID Google (gratis, circa 10 minuti)
+   1. Vai su https://console.cloud.google.com e accedi con lo stesso account. Crea un progetto
+      (nome a scelta, per esempio "Harness Mostra").
+   2. Menu > "API e servizi" > "Libreria": cerca "Google Drive API" e premi "Abilita".
+   3. "API e servizi" > "Schermata consenso OAuth" (oppure "Google Auth Platform"): scegli tipo
+      "Esterno", dai un nome all'app (Harness Mostra), metti la tua email come contatto.
+      Nella sezione "Utenti di prova" (Audience) aggiungi il TUO indirizzo Gmail.
+   4. "Credenziali" (Clients) > "Crea credenziali" > "ID client OAuth" > tipo "Applicazione web".
+      In "Origini JavaScript autorizzate" scrivi l'indirizzo dell'app SENZA percorso, per esempio
+         https://olavcarrara1996.github.io
+      Non serve nessun "URI di reindirizzamento". Premi Crea e copia l'ID client
+      (finisce con .apps.googleusercontent.com).
+
+C) Sul telefono
+   Impostazioni (⚙) > Google Drive: incolla l'ID client, controlla che il nome della cartella sia
+   "Harness Mostra", premi "Sincronizza ora". Google chiede il permesso: dira' che l'app non e' verificata
+   (e' la tua app personale): premi "Avanzate" > "Vai a Harness Mostra" e consenti.
+   Il permesso e' solo di lettura su Drive piu' la creazione del file delle note.
+
+D) Uso quotidiano
+   PC: "Salva per il telefono". Telefono: ☁. Poi sul PC: "Leggi le note" nella stessa finestra, e
+   "Aggiungi alle note della commissione" porta le note di quel progetto nella commissione.
