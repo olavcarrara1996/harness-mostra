@@ -81,3 +81,14 @@ cm (quelle che hai, le altre lasciale vuote), le note e collega uno o piu' proge
 mandare tutto su Drive. Sul PC: File > Modello 3D > "Per il telefono" > "Leggi le note": sotto
 "Persone dal telefono" premi "Misure sul manichino" (le misure vanno sul manichino e tra le persone
 salvate) e "Note nella commissione". Le persone collegate al progetto aperto stanno in cima, con la stella.
+
+SALVATAGGIO AUTOMATICO DEI MODELLI E AGGIORNAMENTO DEL TELEFONO
+===============================================================
+- PC: in File > Modello 3D > "Per il telefono" c'e' la casella "Quando salvo un modello, mettilo anche
+  sul telefono (nella stessa cartella)" (accesa di serie, serve la cartella Drive scelta). Ogni volta
+  che premi "Salva modello" (File > Salva modello) il programma salva anche il pacchetto .hsm nella
+  cartella Drive, dentro una sottocartella con lo stesso nome della cartella dove hai salvato il modello.
+  Il pacchetto ha la posa attuale (le altre pose si aggiungono con "Salva per il telefono").
+- Telefono: quando apri l'app o la ricarichi, controlla da sola Drive. Se Google chiede un tocco compare
+  il pulsante "Tocca per aggiornare dal Drive". I modelli sono raggruppati per cartella (i pulsanti in alto).
+- Un modello cancellato sul PC resta sul telefono finche' non lo cancelli tu (tieni premuto sulla scheda).
