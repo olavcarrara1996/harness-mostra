@@ -93,7 +93,7 @@ SALVATAGGIO AUTOMATICO DEI MODELLI E AGGIORNAMENTO DEL TELEFONO
   il pulsante "Tocca per aggiornare dal Drive". I modelli sono raggruppati per cartella (i pulsanti in alto).
 - Un modello cancellato sul PC resta sul telefono finche' non lo cancelli tu (tieni premuto sulla scheda).
 
-NOVITA' DELLA VERSIONE 1.6
+NOVITA' DELLE VERSIONI 1.6 E 1.7
 ==========================
 - Progetti cancellati: se un progetto arrivato da Drive non c'e' piu' nella cartella, l'app chiede se toglierlo dal telefono o tenerlo.
 - Misure dal PC: sul PC, nella scheda della persona, "Rimanda le misure del manichino al telefono": alla sincronizzazione le misure della persona si aggiornano.
