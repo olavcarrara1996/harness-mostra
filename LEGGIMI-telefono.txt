@@ -192,3 +192,9 @@ VERSIONE 2.6
 - 📦 Lotto: contatore «3 / 12», «＋ Pezzo finito» e la fila dei pezzi (finito, poi controllato ✔, poi da fare).
 - Sincronizzazione automatica: all'apertura, al ritorno, quando torna la rete e circa 25 secondi dopo ogni modifica.
   Una riga sotto la barra dice come sta (Sincronizzato / Da inviare al PC / Offline / Tocca ☁ per accedere).
+
+VERSIONE 2.7
+------------
+- 📖 Guida: in Impostazioni c'e' il pulsante «Guida» con 14 argomenti richiudibili (primi passi, modello 3D, note, persone,
+  prova dal vivo, preventivo e firma, ore e spesa, Oggi, Banco, produzione e montaggio, lotti e controllo finale, etichette QR,
+  sincronizzazione, se qualcosa non va), in italiano, inglese e danese.
