@@ -165,3 +165,15 @@ VERSIONE 2.4
   «Applica e registra»; le fasi finite correggono la stima di quella fase nei lavori futuri (taratura per fase).
 - Il pulsante compare solo per i modelli mandati dal PC con Harness Studio 9.36 o piu' nuovo (rimanda il modello).
 
+
+VERSIONE 2.5
+------------
+- Etichette con QR: inquadra il QR di un'etichetta (stampata dal PC in File > Etichette e macchina) con la fotocamera del
+  telefono: si apre Harness Mostra sulla scheda di quel pezzo, con progetto, misure, copia e fasi che restano.
+  Dalla scheda puoi aprire il progetto, il piano di produzione o il controllo finale.
+- ✔ Controllo finale: dentro il progetto (o tenendo premuta la scheda) spunti sei controlli (bordi, rivetti, cuciture,
+  metallo, misure, finitura), scrivi una nota e aggiungi fino a 3 foto del pezzo finito.
+- Con «Sincronizza» il controllo arriva sul PC: File > Modello 3D > «Leggi le note» > «Salva il controllo finale»; poi
+  compare nel passo «Controllo finale» di «Prima di consegnare».
+- Per i lotti: se sul PC hai impostato un lotto, le fasi di produzione sul telefono sono stimate sul lotto intero
+  («Lotto di N pezzi»). Rimanda il modello dal PC per avere il piano, il lotto e i pezzi del QR.
