@@ -62,3 +62,16 @@ label.f{display:block;margin:10px 0;font-size:13px;color:var(--dim)}label.f>*{ma
 .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}.pgrid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}.pbig{width:100%;border-radius:10px}
 .vrow button.on{background:var(--acc,#7a3cff);color:#fff}.badge.vd{right:6px;left:auto}
 .batag{display:none;position:absolute;top:calc(var(--sa-t) + 64px);left:50%;transform:translateX(-50%);z-index:5;background:rgba(0,0,0,.6);padding:6px 12px;border-radius:12px;font-weight:700}.batag:not([hidden]){display:block}
+/* firma, lavoro, spesa, misure guidate, fotocamera, AR */
+.sgc{width:100%;height:auto;aspect-ratio:720/260;background:#fff;border-radius:12px;touch-action:none;display:block;margin:6px 0;border:1px solid var(--line)}
+.signold{display:flex;gap:10px;align-items:center;margin-bottom:6px}.signold img{width:140px;border-radius:8px;background:#fff}
+.tbanner{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--acc);border-radius:14px;padding:10px 14px;margin:6px 0}.tbanner b{font-size:26px;font-variant-numeric:tabular-nums}
+.prow .tgo{padding:8px 14px;border-radius:12px;flex:none}
+.srow{display:flex;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid var(--line);font-size:15px}.srow input{width:22px;height:22px;flex:none}.srow .sn{flex:1}.srow .sq{color:var(--dim);font-size:13px;text-align:right}.srow.done .sn{text-decoration:line-through;color:var(--dim)}
+.mg{display:flex;flex-direction:column;gap:6px;align-items:center}.mg>div:last-child{width:100%}.mgp{font-size:12px;color:var(--dim)}.bsv{height:200px;width:auto}.bsv .bd *{fill:#3a3a46;stroke:none}.bsv .gl{stroke:#ff3b6b;stroke-width:2.6;fill:none}.mg h3{margin:4px 0}
+.mgin{font-size:28px;text-align:center;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--txt);width:100%;box-sizing:border-box}.warn{background:#5a3a00;color:#ffd48a;border-radius:10px;padding:8px 10px;font-size:13px;margin-top:6px}
+#camVid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;background:#000}#view.camon #vhost{z-index:1}#view.camon .tools,#view.camon #lock{display:none}
+#camUi{position:absolute;left:0;right:0;bottom:calc(var(--sa-b,0px) + 14px);z-index:6;display:flex;flex-direction:column;gap:10px;align-items:center;padding:0 16px}.camop{background:rgba(0,0,0,.55);border-radius:999px;padding:6px 14px;display:flex;gap:8px;align-items:center;color:#fff}
+.camb{display:flex;gap:28px;align-items:center}.camb button{width:48px;height:48px;border-radius:50%;border:none;background:rgba(0,0,0,.55);color:#fff;font-size:20px}.camb .shut{width:70px;height:70px;background:#fff;border:5px solid #ffffff88;background-clip:padding-box}
+#arOv{position:absolute;inset:0;z-index:30;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between;padding:calc(var(--sa-t,0px) + 12px) 14px calc(var(--sa-b,0px) + 14px)}#arOv[hidden]{display:none}
+.arh{pointer-events:none;align-self:center;background:rgba(0,0,0,.6);color:#fff;border-radius:12px;padding:8px 14px;text-align:center}.arb{display:flex;gap:10px;justify-content:center;pointer-events:auto}.arb button{padding:12px 16px;border-radius:14px;border:none;background:rgba(0,0,0,.65);color:#fff;font-size:15px}

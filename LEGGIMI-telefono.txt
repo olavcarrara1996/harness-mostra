@@ -111,3 +111,12 @@ NOVITA' DELLE VERSIONI 1.6, 1.7 E 1.8
 
 VERSIONE 1.9
 - Il manichino ora gira come nel programma sul PC: si gira attorno all'asse del corpo, senza inerzia (si ferma appena alzi il dito) e il pizzico zooma verso le dita.
+
+
+VERSIONE 2.0
+- Note puntate: nella vista 3D tocca "Note puntate", poi un punto del modello: scrivi la nota. I punti restano numerati sul modello. Sul PC, in "Leggi le note", compaiono sul manichino.
+- Firma del cliente: apri le note del progetto (📝) e tocca "Firma del cliente". Il cliente firma col dito; sul PC la firma si salva nella commissione e compare nel preventivo in PDF.
+- Scheda "Lavoro" (in alto, accanto a Progetti e Persone): il cronometro delle ore di lavoro (premi ▶ su un progetto, ⏹ per fermare; tocca la riga per correggere o aggiungere minuti) e la lista della spesa mandata dal PC ("Manda la lista della spesa al telefono"): spunti quello che compri e sul PC le voci spuntate vanno in magazzino.
+- Misure guidate: in una persona tocca "Misure guidate": una misura per volta, con il disegno di dove mettere il metro e un avviso se il numero sembra strano.
+- Prova: la fotocamera con l'harness trasparente sopra, per metterlo sulla persona e scattare. Serve il permesso della fotocamera; la foto non viene mandata da nessuna parte (la condividi tu).
+- AR 1:1: se il telefono la supporta compare il pulsante: inquadri il pavimento, tocchi, e il modello appare a grandezza reale.
