@@ -120,3 +120,16 @@ VERSIONE 2.0
 - Misure guidate: in una persona tocca "Misure guidate": una misura per volta, con il disegno di dove mettere il metro e un avviso se il numero sembra strano.
 - Prova: la fotocamera con l'harness trasparente sopra, per metterlo sulla persona e scattare. Serve il permesso della fotocamera; la foto non viene mandata da nessuna parte (la condividi tu).
 - AR 1:1: se il telefono la supporta compare il pulsante: inquadri il pavimento, tocchi, e il modello appare a grandezza reale.
+
+VERSIONE 2.1
+------------
+PROVA DAL VIVO. Sul PC, in File > Modelli pronti, Carica modello e Salva modello, ogni modello e
+ogni progetto ha il suo pallino («Non provato», «In prova», «Provato, funziona», «Provato, da
+correggere»). Quando mandi il progetto al telefono, il pallino e la data arrivano con lui:
+- nell'elenco dei progetti vedi il pallino e la data sulla scheda;
+- sopra l'elenco compaiono i filtri Tutti / Provati / Funzionano / Da correggere / Non provati
+  (si vedono solo se almeno un progetto ha uno stato);
+- quando scrivi una nota c'e' la casella «Problema emerso alla prova dal vivo»: se la spunti,
+  la nota (con il punto toccato sul modello, se hai usato «Note puntate») va nel diario della
+  prova sul PC. Sul PC, in «Leggi le note», premi «Metti nel diario della prova».
+Lo stato si cambia solo sul PC; sul telefono si segnano i problemi mentre sei in giro.
