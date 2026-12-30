@@ -107,3 +107,7 @@ NOVITA' DELLE VERSIONI 1.6, 1.7 E 1.8
 - Cosa c'e' sul telefono: in Impostazioni c'e' l'elenco dei progetti con il peso, le pose, il movimento, i documenti e il prezzo.
 - Manichini del PC: sul PC "Manda i manichini salvati al telefono". Sul telefono, nelle Persone, appaiono sotto "Manichini salvati sul PC": tocca uno e "Crea persona da questo manichino".
 - I pacchetti sono molto piu' leggeri di prima (movimento e documenti: da 16 a circa 6 MB).
+
+
+VERSIONE 1.9
+- Il manichino ora gira come nel programma sul PC: si gira attorno all'asse del corpo, senza inerzia (si ferma appena alzi il dito) e il pizzico zooma verso le dita.
