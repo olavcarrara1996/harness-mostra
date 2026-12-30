@@ -210,3 +210,9 @@ VERSIONE 2.8
 - Titoli di gruppo richiudibili (stato ricordato) nelle schede e nei fogli.
 - Impostazioni › Aspetto: tema scuro / chiaro / come il telefono, dimensione del testo (normale, grande, molto grande), alto contrasto. La vista 3D resta scura per leggere bene l'harness.
 - Guida: nuovo argomento «Muoversi nell'app» (italiano, inglese, danese).
+
+VERSIONE 2.9 (prestazioni)
+--------------------------
+- Avvio molto piu' rapido: il codice del 3D (circa 575 KB), la guida e la ricerca si caricano solo al primo uso (prima l'app scaricava e analizzava subito 758 KB; ora ne servono 96 KB per l'elenco). Un momento dopo l'avvio il 3D si prepara da solo, cosi' il primo progetto si apre subito. Resta tutto in cache: funziona anche senza rete.
+- Archivio piu' leggero: i modelli 3D e i PDF stanno ora in un archivio a parte. Elenco progetti, Oggi, Banco, Persone, ricerca e sincronizzazione non rileggono piu' tutti i modelli di tutti i progetti (con 24 progetti: avvio da 1,6 s a 0,2 s, ritorno all'elenco da 3,9 s a 0,1 s, memoria da 228 a 30 MB, misurati con CPU rallentata 4 volte). I progetti gia' sul telefono si convertono da soli al primo avvio: non perdi nulla (note, prove, firme, ore restano).
+- Visore 3D: da fermo ridisegna circa 10 volte al secondo invece di 60 (meno calore e consumo); appena tocchi, cambi vista o posa torna a piena velocita'.
