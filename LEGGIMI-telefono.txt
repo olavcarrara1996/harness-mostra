@@ -177,3 +177,18 @@ VERSIONE 2.5
   compare nel passo «Controllo finale» di «Prima di consegnare».
 - Per i lotti: se sul PC hai impostato un lotto, le fasi di produzione sul telefono sono stimate sul lotto intero
   («Lotto di N pezzi»). Rimanda il modello dal PC per avere il piano, il lotto e i pezzi del QR.
+
+VERSIONE 2.6
+------------
+- Montaggio passo-passo: dentro il progetto (o tenendo premuta la scheda) c'e' 🔧 Montaggio con i passi del foglio di
+  montaggio a caratteri grandi: «Fatto», «Avanti», «Indietro», elenco dei passi, schermo sempre acceso. Con 🎤 Voce (se
+  il telefono la offre) dici «avanti», «indietro» o «fatto». Quando tutti i passi di una fase sono fatti, la fase risulta
+  «Fatta» in Produzione. Serve il modello rimandato dal PC con Harness Studio 9.38 o piu' nuovo.
+- Scheda «Oggi»: le commissioni aperte dalla scadenza piu' vicina, con le fasi che restano e il lotto. Toccandone una apri
+  montaggio, produzione, lotto e controllo finale. I promemoria (se li attivi) compaiono una volta al giorno quando apri l'app.
+- Scheda «Banco»: magazzino del PC con le soglie (sotto scorta in evidenza, «riordina N»), «Uso» e «Comprato», e «Nuovo
+  scarto» per i ritagli avanzati. Sul PC: «Manda magazzino e agenda al telefono» prima, poi «Sincronizza» sul telefono;
+  le variazioni tornano sul PC in «Leggi le note» (Applica al magazzino, Aggiungi agli scarti).
+- 📦 Lotto: contatore «3 / 12», «＋ Pezzo finito» e la fila dei pezzi (finito, poi controllato ✔, poi da fare).
+- Sincronizzazione automatica: all'apertura, al ritorno, quando torna la rete e circa 25 secondi dopo ogni modifica.
+  Una riga sotto la barra dice come sta (Sincronizzato / Da inviare al PC / Offline / Tocca ☁ per accedere).
