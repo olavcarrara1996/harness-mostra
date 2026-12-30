@@ -156,3 +156,12 @@ VERSIONE 2.3
 - Lo schermo resta acceso mentre sei in prova (se il telefono lo permette).
 - Ogni problema segnato porta con se' il tipo (stringe, sfrega, fa male...): il PC lo usa per suggerire correzioni.
 
+VERSIONE 2.4
+------------
+- 🛠 Produzione: dentro il progetto (o tenendo premuta la scheda) trovi le fasi del lavoro con il tempo stimato dal
+  PC: Taglio e bordi, Fori, Cuciture, Rivetti, Montaggio. Per ogni fase: «Avvia» / «Pausa» (cronometro), «+5 min» per
+  aggiungere minuti a mano, «Fatta». Il cronometro va avanti anche se esci dalla schermata.
+- Con «Sincronizza» i tempi arrivano sul PC: in File > Modello 3D > «Leggi le note» compare «Produzione dal telefono» con
+  «Applica e registra»; le fasi finite correggono la stima di quella fase nei lavori futuri (taratura per fase).
+- Il pulsante compare solo per i modelli mandati dal PC con Harness Studio 9.36 o piu' nuovo (rimanda il modello).
+
