@@ -216,3 +216,12 @@ VERSIONE 2.9 (prestazioni)
 - Avvio molto piu' rapido: il codice del 3D (circa 575 KB), la guida e la ricerca si caricano solo al primo uso (prima l'app scaricava e analizzava subito 758 KB; ora ne servono 96 KB per l'elenco). Un momento dopo l'avvio il 3D si prepara da solo, cosi' il primo progetto si apre subito. Resta tutto in cache: funziona anche senza rete.
 - Archivio piu' leggero: i modelli 3D e i PDF stanno ora in un archivio a parte. Elenco progetti, Oggi, Banco, Persone, ricerca e sincronizzazione non rileggono piu' tutti i modelli di tutti i progetti (con 24 progetti: avvio da 1,6 s a 0,2 s, ritorno all'elenco da 3,9 s a 0,1 s, memoria da 228 a 30 MB, misurati con CPU rallentata 4 volte). I progetti gia' sul telefono si convertono da soli al primo avvio: non perdi nulla (note, prove, firme, ore restano).
 - Visore 3D: da fermo ridisegna circa 10 volte al secondo invece di 60 (meno calore e consumo); appena tocchi, cambi vista o posa torna a piena velocita'.
+
+VERSIONE 2.10 (copia di sicurezza e controllo qualita')
+-------------------------------------------------------
+- Impostazioni › Copia di sicurezza: «Esporta tutto» crea un file .hmb (Harness-Mostra-backup-AAAA-MM-GG.hmb) con note, persone (con foto), stati dei progetti (prova, produzione, controllo finale, lotti, firme, esiti, montaggio), dati del banco, ore, spesa e impostazioni. Non ci sono i modelli 3D e i PDF (tornano dal PC o da Drive) e non c'e' il codice di accesso a Drive.
+- «Ripristina da file»: chiede conferma con i numeri, non cancella e non sovrascrive niente: aggiunge solo cio' che manca. I progetti che non ci sono tornano come segnaposto «Da riscaricare» (non si aprono finche' non arriva il modello: ☁ Sincronizza o importa di nuovo il file dal PC; i dati del telefono restano).
+- Le Impostazioni mostrano la data dell'ultima copia e ti ricordano di farla se non c'e' o ha piu' di 30 giorni.
+- Controllo qualita': provate con axe-core 11 schermate nei due temi. Corretti: contrasto di testo bianco sui pulsanti viola e sulle etichette della barra strumenti del visore, ordine dei titoli nelle Impostazioni, area principale della pagina (main), avvisi letti dagli screen reader (toast), pulsanti piu' grandi (almeno 44 px di lato: barra in alto, Mostra/Prova/Produci, striscia di stato).
+- Guida: nuovo argomento «Copia di sicurezza» (italiano, inglese, danese).
+- Prove nel repository: mostra/test (bash mostra/test/tutti.sh): 12 prove, tra cui backup.js e accessibilita.js (richiede axe-core in /tmp/axe).
