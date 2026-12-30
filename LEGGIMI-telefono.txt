@@ -132,4 +132,17 @@ correggere»). Quando mandi il progetto al telefono, il pallino e la data arriva
 - quando scrivi una nota c'e' la casella «Problema emerso alla prova dal vivo»: se la spunti,
   la nota (con il punto toccato sul modello, se hai usato «Note puntate») va nel diario della
   prova sul PC. Sul PC, in «Leggi le note», premi «Metti nel diario della prova».
-Lo stato si cambia solo sul PC; sul telefono si segnano i problemi mentre sei in giro.
+(Dalla 2.2 lo stato si cambia anche dal telefono: vedi sotto.)
+
+VERSIONE 2.2
+------------
+- Stato della prova dal telefono: tocca 🧪 nel progetto (o tieni premuta la scheda e scegli «Stato della prova»),
+  scegli uno dei quattro stati e, se vuoi, scrivi una nota. Con «Sincronizza» lo stato arriva sul PC: in
+  File > Modello 3D > «Leggi le note» compare «Stato della prova cambiato sul telefono» con il pulsante
+  «Applica». Se hai cambiato lo stato sul telefono, un pacchetto piu' vecchio non lo cancella.
+- «Sono in prova»: dallo stesso foglio premi «Sono in prova». Schermo intero con il cronometro e un grande
+  «Segna problema»: si apre la sagoma del corpo (Davanti/Dietro), tocchi la zona, scegli il tipo (stringe,
+  sfrega, fa male, allenta o scivola, si sgancia, altro), puoi aggiungere due parole, salva. Il telefono
+  vibra. Ogni problema e' una nota di prova che sul PC va nel diario («Metti nel diario della prova»).
+  «Fine prova» chiede «Tutto bene» o «Da correggere», segna lo stato e scrive «Prova di N min, M problemi».
+  Se chiudi l'app durante la prova, alla riapertura riprende dal cronometro.
