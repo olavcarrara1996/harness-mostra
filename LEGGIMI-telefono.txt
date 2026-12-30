@@ -93,7 +93,7 @@ SALVATAGGIO AUTOMATICO DEI MODELLI E AGGIORNAMENTO DEL TELEFONO
   il pulsante "Tocca per aggiornare dal Drive". I modelli sono raggruppati per cartella (i pulsanti in alto).
 - Un modello cancellato sul PC resta sul telefono finche' non lo cancelli tu (tieni premuto sulla scheda).
 
-NOVITA' DELLE VERSIONI 1.6 E 1.7
+NOVITA' DELLE VERSIONI 1.6, 1.7 E 1.8
 ==========================
 - Progetti cancellati: se un progetto arrivato da Drive non c'e' piu' nella cartella, l'app chiede se toglierlo dal telefono o tenerlo.
 - Misure dal PC: sul PC, nella scheda della persona, "Rimanda le misure del manichino al telefono": alla sincronizzazione le misure della persona si aggiornano.
@@ -102,3 +102,8 @@ NOVITA' DELLE VERSIONI 1.6 E 1.7
 - Manichino completo: se sul PC premi "Rimanda le misure del manichino al telefono", la persona porta con se' anche postura e misure professionali. Sul PC "Manichino completo sul PC" lo riprende com'era (con le sole misure cambiate sul telefono).
 - Movimento: se sul PC scegli un movimento nel pacchetto, nella vista 3D compare "Movimento": le pose scorrono avanti e indietro. Toccalo ancora per fermarlo.
 - Documenti: se sul PC metti la spunta ai documenti per il cliente, compare "Documenti" (preventivo, scheda tecnica, biglietto di cura in PDF): li apri o li condividi dal telefono. In modalita' cliente il pulsante e' nascosto.
+- Esito del cliente: aprendo le note di un progetto (📝) tocchi Approvato, Da modificare o Rifiutato. Sul PC, in "Leggi le note del telefono", "Applica alla commissione" porta l'esito nello stato.
+- Prima/Dopo: se sul PC scegli una versione salvata ("Prima: ..."), nella vista 3D il pulsante "Prima/Dopo" passa dall'harness attuale alla versione precedente, senza muovere la camera.
+- Cosa c'e' sul telefono: in Impostazioni c'e' l'elenco dei progetti con il peso, le pose, il movimento, i documenti e il prezzo.
+- Manichini del PC: sul PC "Manda i manichini salvati al telefono". Sul telefono, nelle Persone, appaiono sotto "Manichini salvati sul PC": tocca uno e "Crea persona da questo manichino".
+- I pacchetti sono molto piu' leggeri di prima (movimento e documenti: da 16 a circa 6 MB).
