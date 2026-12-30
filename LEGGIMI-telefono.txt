@@ -226,3 +226,10 @@ VERSIONE 2.10 (copia di sicurezza e controllo qualita')
 - Guida: nuovo argomento «Copia di sicurezza» (italiano, inglese, danese).
 - Prove nel repository: mostra/test (bash mostra/test/tutti.sh): 12 prove, tra cui backup.js e accessibilita.js (richiede axe-core in /tmp/axe).
 - L'app ora si chiama «Harness» (titolo, nome sotto l'icona, nome nel manifest, titolo delle note esportate). Non cambiano: il nome della cartella Drive («Harness Mostra») e dei file scambiati con il PC («Harness Mostra note.json», «… banco.json» ecc.), altrimenti il PC non li troverebbe piu'. Se l'app e' gia' installata sul telefono, il nome sotto l'icona si aggiorna da solo dopo un po' (o reinstallala dal menu del browser).
+
+VERSIONE 2.11 (stile sobrio)
+----------------------------
+- Aspetto rifatto con pochi colori: grigi neutri e un solo colore d'accento (sabbia/ottone nel tema scuro, inchiostro con titoli color ottone nel tema chiaro). Spariti il viola e gli arancioni: stati e avvisi usano toni tenui (verde salvia, ocra, rosso mattone).
+- Icone semplici a linea al posto delle emoji (in basso, in alto, nel visore, nei pulsanti, nelle schede e nella guida). Le emoji senza icona corrispondente restano ma in grigio. Le icone da sole hanno un nome per gli screen reader.
+- Titoli di sezione in maiuscoletto grigio, casella «Alto contrasto» e altre caselle a dimensione giusta (prima era enorme), pulsante «+» tondo, barra in basso con puntino sulla scheda attiva.
+- Nuova icona dell'app: manichino con ring e cinghie a linea, sabbia su nero (anche versione maschera per Android).

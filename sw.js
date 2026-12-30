@@ -1,6 +1,6 @@
 // Harness Mostra: funziona anche senza rete. Con la rete prende sempre la versione piu' nuova; senza, usa quella salvata.
 // L'elenco dei file e il nome della cache li scrive tools/mostra.mjs a ogni compilazione.
-const CACHE = 'hm-wm9r2r', FILES = ["./","app.js","c-2YTWY3IR.js","c-52FJHYDD.js","c-GY2NNONH.js","c-K7O63PWZ.js","c-VHNSBD2M.js","c-XPYEDDZK.js","c-YCVIPPPE.js","c-ZKSEHQ7C.js","icon-192.png","icon-512.png","icon-maskable.png","index.html","manifest.webmanifest","style.css"];
+const CACHE = 'hm-1tu2kuo', FILES = ["./","app.js","c-2YTWY3IR.js","c-52FJHYDD.js","c-EMPBWXZF.js","c-GY2NNONH.js","c-K7O63PWZ.js","c-VHNSBD2M.js","c-XPYEDDZK.js","c-YCVIPPPE.js","icon-192.png","icon-512.png","icon-maskable.png","index.html","manifest.webmanifest","style.css"];
 const hashed = u => /\/c-[A-Za-z0-9_-]+\.js$/.test(u.pathname); // pezzi con il nome a hash: non cambiano mai, si prendono dalla cache
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
