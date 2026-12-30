@@ -146,3 +146,13 @@ VERSIONE 2.2
   vibra. Ogni problema e' una nota di prova che sul PC va nel diario («Metti nel diario della prova»).
   «Fine prova» chiede «Tutto bene» o «Da correggere», segna lo stato e scrive «Prova di N min, M problemi».
   Se chiudi l'app durante la prova, alla riapertura riprende dal cronometro.
+
+VERSIONE 2.3
+------------
+- «Come va?» durante «Sono in prova»: nella schermata della prova scegli ogni quanto (mai, 5, 10, 15, 30 minuti;
+  di base 10). Allo scadere il telefono vibra e chiede: Bene / Un po' fastidioso / Male (oppure Salta). Le risposte
+  restano sotto il cronometro come faccine. A «Fine prova» la curva parte con lo stato; sul PC, in «Leggi le note»,
+  premi «Applica» e la vedi nella Cronologia della prova.
+- Lo schermo resta acceso mentre sei in prova (se il telefono lo permette).
+- Ogni problema segnato porta con se' il tipo (stringe, sfrega, fa male...): il PC lo usa per suggerire correzioni.
+
