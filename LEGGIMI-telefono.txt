@@ -198,3 +198,15 @@ VERSIONE 2.7
 - 📖 Guida: in Impostazioni c'e' il pulsante «Guida» con 14 argomenti richiudibili (primi passi, modello 3D, note, persone,
   prova dal vivo, preventivo e firma, ore e spesa, Oggi, Banco, produzione e montaggio, lotti e controllo finale, etichette QR,
   sincronizzazione, se qualcosa non va), in italiano, inglese e danese.
+
+VERSIONE 2.8
+------------
+- Interfaccia ripensata come quella del PC. Schede in basso (Progetti, Oggi, Banco, Persone, Lavoro); in alto solo icone: 🔎 ricerca unica, ☁ sincronizza, 📝 note, ⚙ impostazioni, ＋ importa.
+- 🔎 Ricerca unica: progetti, persone, note, voci di magazzino e azioni (sincronizza, importa, impostazioni, guida, cambia tema...).
+- «Riprendi da dove eri»: in cima ai Progetti gli ultimi aperti (con 3 o piu' progetti).
+- Nel progetto: interruttore Mostra / Prova / Produci (pulsanti con icona e nome, solo quelli che servono); ⤢ Adatta (1 tocco harness, 2 tocchi corpo intero, anche doppio tocco sul modello); pavimento sfumato sotto il manichino.
+- Striscia di stato sotto il titolo (prova, pezzi, pose, prezzo, note): un tocco apre la scheda del progetto.
+- Fogli dal basso con maniglia (mezza o tutta altezza); in orizzontale diventano pannello laterale e il modello resta visibile e girabile.
+- Titoli di gruppo richiudibili (stato ricordato) nelle schede e nei fogli.
+- Impostazioni › Aspetto: tema scuro / chiaro / come il telefono, dimensione del testo (normale, grande, molto grande), alto contrasto. La vista 3D resta scura per leggere bene l'harness.
+- Guida: nuovo argomento «Muoversi nell'app» (italiano, inglese, danese).
