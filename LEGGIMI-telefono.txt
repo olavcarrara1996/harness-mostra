@@ -243,3 +243,11 @@ VERSIONE 2.12 (colore a scelta, prove di robustezza)
 VERSIONE 2.13 (colore Viola)
 ----------------------------
 - Tra i colori d'accento in Impostazioni c'è anche il Viola, quello delle prime versioni, molto bello con il tema scuro.
+
+VERSIONE 2.14 (manichino sul telefono)
+--------------------------------------
+- Nuovo pulsante «Manichino 3D…» nella scheda Persone: vedi un manichino da solo, come un progetto (si gira, si cambia vista). Puoi sceglierlo standard, costruito sulle misure di una persona oppure su quelle di un manichino arrivato dal PC. Senza misure esce il manichino standard.
+- Dentro un modello c'è il pulsante «Corpo»: metti sotto il modello un altro manichino (di una persona o del PC) oppure torni a quello del modello. La scelta si ricorda per ogni progetto.
+- Il corpo si scarica la prima volta che lo usi (circa 1 MB) e poi resta sul telefono, anche senza rete.
+- È un'approssimazione del manichino del PC (qualche millimetro di differenza): le pose non ci sono e le cinghie sono fatte per il manichino del PC, quindi su un altro corpo possono non combaciare.
+- Per mandare un modello da combinare con i manichini del telefono, dal PC togli la casella «Includi il manichino».
