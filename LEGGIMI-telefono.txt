@@ -251,3 +251,10 @@ VERSIONE 2.14 (manichino sul telefono)
 - Il corpo si scarica la prima volta che lo usi (circa 1 MB) e poi resta sul telefono, anche senza rete.
 - È un'approssimazione del manichino del PC (qualche millimetro di differenza): le pose non ci sono e le cinghie sono fatte per il manichino del PC, quindi su un altro corpo possono non combaciare.
 - Per mandare un modello da combinare con i manichini del telefono, dal PC togli la casella «Includi il manichino».
+
+VERSIONE 2.15 (Progetti, Modelli, Manichini)
+--------------------------------------------
+- In prima pagina ci sono tre sezioni: Progetti, Modelli e Manichini, ognuna con le sue cartelle (i pulsanti sotto le sezioni).
+- Su Google Drive, dentro «Harness Mostra», il PC ora usa tre cartelle: Modelli (da «Salva modello», senza manichino), Manichini (da «Salva manichino», un file per manichino) e Progetti (da «Salva progetto per il telefono»). Le sottocartelle della libreria del PC si ritrovano uguali sul telefono.
+- I file che erano già nella cartella principale restano tra i Progetti. Se prima avevi salvato un modello dal PC, la vecchia copia nella radice di Drive si può cancellare: ora la copia giusta sta in Modelli.
+- La sezione Manichini mostra il manichino standard, quelli salvati sul PC (per cartella) e le persone con misure; toccandone uno lo vedi in 3D.
