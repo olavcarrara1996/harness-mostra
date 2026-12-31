@@ -144,7 +144,7 @@ html[data-hc="1"] button,html[data-hc="1"] input,html[data-hc="1"] select,html[d
 #home .bar h1{font-size:17px}#home .bar{gap:6px}#home .bar button{min-width:44px;padding:8px 6px}
 
 /* v2.8 rifiniture: la vista 3D resta scura anche con il tema chiaro; striscia di stato compatta */
-html[data-theme=light] #view{--bg:#131314;--card:#1b1b1d;--card2:#252527;--line:#3a3a3f;--txt:#f1f1ee;--dim:#b4b4b8;--acc:#d4c4a8;--acc2:#d4c4a8;--on-acc:#17130d;--acc-soft:#26231d;color:#f1f1ee}
+html[data-theme=light] #view{--bg:#131314;--card:#1b1b1d;--card2:#252527;--line:#3a3a3f;--txt:#f1f1ee;--dim:#b4b4b8;--acc:var(--vacc,#d4c4a8);--acc2:var(--vacc2,#d4c4a8);--on-acc:var(--von-acc,#17130d);--acc-soft:var(--vacc-soft,#26231d);color:#f1f1ee}
 html[data-theme=light] #view .bar button,html[data-theme=light] #view .asw{background:#1b1b1dcc;color:#f1f1ee;border-color:#3a3a3f}
 html[data-theme=light] #view .bar h1,html[data-theme=light] #view .bar .ttl{color:#f1f1f6;text-shadow:0 1px 4px #000a}
 .vstat{left:50%;right:auto;transform:translateX(-50%);max-width:calc(100% - 20px);gap:8px;padding:3px 14px}

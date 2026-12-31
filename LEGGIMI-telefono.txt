@@ -233,3 +233,9 @@ VERSIONE 2.11 (stile sobrio)
 - Icone semplici a linea al posto delle emoji (in basso, in alto, nel visore, nei pulsanti, nelle schede e nella guida). Le emoji senza icona corrispondente restano ma in grigio. Le icone da sole hanno un nome per gli screen reader.
 - Titoli di sezione in maiuscoletto grigio, casella «Alto contrasto» e altre caselle a dimensione giusta (prima era enorme), pulsante «+» tondo, barra in basso con puntino sulla scheda attiva.
 - Nuova icona dell'app: manichino con ring e cinghie a linea, sabbia su nero (anche versione maschera per Android).
+
+VERSIONE 2.12 (colore a scelta, prove di robustezza)
+----------------------------------------------------
+- In Impostazioni puoi scegliere il colore d'accento: Sabbia (quello di prima), Salvia, Ardesia, Rosa antico, Glicine o Grafite. Vale per il tema scuro e per il chiaro e si ricorda.
+- Provata con file rovinati (troncati, vuoti, a caso), memoria piena, nomi lunghissimi o con codice dentro, modelli 3D danneggiati e copie di sicurezza ostili: l'app avvisa e resta in piedi, senza lasciare progetti a metà.
+- Correzione: una copia di sicurezza con la «prova» scritta in modo strano non può più bloccare l'elenco dei progetti.
