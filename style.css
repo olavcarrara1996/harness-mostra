@@ -183,3 +183,4 @@ input[type=checkbox],input[type=radio]{width:22px;height:22px;min-height:0;paddi
 .chk{gap:12px}
 .seg{padding-top:10px}.seg button{flex:1}.seg small{opacity:.7;margin-left:4px;font-size:.85em}
 .seg button{min-height:44px}
+.seg2{display:flex;gap:8px;margin:0 0 10px}.seg2 button{flex:1;min-height:44px;border-radius:999px}.seg2 button.on{outline:2px solid var(--acc2);background:var(--acc-soft)}

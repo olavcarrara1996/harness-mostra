@@ -258,3 +258,11 @@ VERSIONE 2.15 (Progetti, Modelli, Manichini)
 - Su Google Drive, dentro «Harness Mostra», il PC ora usa tre cartelle: Modelli (da «Salva modello», senza manichino), Manichini (da «Salva manichino», un file per manichino) e Progetti (da «Salva progetto per il telefono»). Le sottocartelle della libreria del PC si ritrovano uguali sul telefono.
 - I file che erano già nella cartella principale restano tra i Progetti. Se prima avevi salvato un modello dal PC, la vecchia copia nella radice di Drive si può cancellare: ora la copia giusta sta in Modelli.
 - La sezione Manichini mostra il manichino standard, quelli salvati sul PC (per cartella) e le persone con misure; toccandone uno lo vedi in 3D.
+
+VERSIONE 2.16 (cartelle dal telefono, ricerca in tutto)
+-------------------------------------------------------
+- Tieni premuto su un progetto o un modello: «Sposta in una cartella…». Scegli Progetti o Modelli, una cartella che c'è già, «Senza cartella» oppure scrivi il nome di una nuova. Lo stesso comando c'è nel visore, in «Altro». Lo spostamento resta anche dopo «Sincronizza».
+- Tieni premuto su un manichino arrivato dal PC per metterlo in una cartella (anche nuova).
+- La ricerca con la lente trova ora anche i modelli e i manichini, in gruppi separati.
+- Se sul PC (o su Drive) sposti un file in un'altra cartella, il telefono lo segue alla prossima sincronizzazione, a meno che tu l'abbia già spostato qui.
+- Correzione: dal menu del progetto, «Rinomina» ed «Elimina» non completavano l'azione (i pulsanti Salva e Elimina non rispondevano). Ora funzionano.
