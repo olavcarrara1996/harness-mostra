@@ -273,3 +273,8 @@ VERSIONE 2.17 (restare collegati a Google, impostazioni riordinate)
 - Limite: senza un server Google non permette di restare collegati per sempre; con questo sistema devi toccare di rado, non mai.
 - Impostazioni → Google Drive: «Cambia account» (ti fa scegliere un altro account Google) ed «Esci» (dimentica l'account e revoca il permesso).
 - Impostazioni riordinate: in alto la scheda dell'account con «Sincronizza ora»; sotto quattro sezioni che si aprono con un tocco: Aspetto (lingua, tema, testo, colore con pallini, alto contrasto), Google Drive, Dati e copie di sicurezza, Guida e informazioni. Ne resta aperta una sola alla volta.
+
+VERSIONE 2.18 (livelli dell'app)
+--------------------------------
+- Impostazioni → Aspetto → «Livello dell'app»: Essenziale (solo Progetti e Persone, e nel visore solo Mostra), Normale (anche Oggi e la scheda Prova, senza Banco e Produzione) ed Esperto (tutto, com'era). Di serie resta Esperto.
+- Il livello si ricorda dopo il riavvio. Serve a chi usa il telefono solo per mostrare i progetti al cliente.
