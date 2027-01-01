@@ -278,3 +278,9 @@ VERSIONE 2.18 (livelli dell'app)
 --------------------------------
 - Impostazioni → Aspetto → «Livello dell'app»: Essenziale (solo Progetti e Persone, e nel visore solo Mostra), Normale (anche Oggi e la scheda Prova, senza Banco e Produzione) ed Esperto (tutto, com'era). Di serie resta Esperto.
 - Il livello si ricorda dopo il riavvio. Serve a chi usa il telefono solo per mostrare i progetti al cliente.
+
+VERSIONE 2.19 (schede più chiare, visore più libero)
+----------------------------------------------------
+- Sulle schede dei progetti: sotto il nome compare una pillola con lo stato della prova (Provato, Da correggere…) e il nome del cliente è in grassetto.
+- Nel visore 3D la barra degli strumenti si abbassa e si fa trasparente mentre ruoti con il dito e torna appena lo alzi.
+- Piccole animazioni (pressione sulle schede, apertura delle sezioni delle Impostazioni): spente se sul telefono hai «Riduci animazioni».

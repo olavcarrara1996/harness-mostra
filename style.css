@@ -189,3 +189,10 @@ input[type=checkbox],input[type=radio]{width:22px;height:22px;min-height:0;paddi
 .setc .sci{width:28px;text-align:center;font-size:1.15em;flex:none}.setc .sct{font-weight:600;flex:none}.setc .scs{color:var(--dim);font-size:.85em;margin-left:auto;text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .setc>summary::after{content:'›';color:var(--dim);font-size:1.4em;margin-left:4px;transition:transform .15s}.setc[open]>summary::after{transform:rotate(90deg)}.setc[open]>summary{border-bottom:1px solid var(--line)}.setc .scb{padding:6px 14px 14px}
 .sws{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}.sw{width:44px;height:44px;min-height:44px;border-radius:50%;padding:0;border:2px solid var(--line)}.sw.on{outline:3px solid var(--txt);outline-offset:2px}
+/* 9.47: chip di stato sulle schede, barra del visore che si abbassa mentre ruoti, transizioni leggere */
+.card .chipRow{padding:0 10px 4px}.chip{display:inline-flex;align-items:center;gap:5px;font-size:11px;line-height:1;padding:3px 8px;border-radius:999px;background:var(--card2);border:1px solid var(--line);color:var(--txt)}.chip .pvd{width:8px;height:8px}
+.card .sb b{color:var(--txt);font-weight:600}
+#view .tools{transition:transform .22s ease,opacity .22s ease}#view.moving .tools{transform:translateY(70%);opacity:.18;pointer-events:none}
+@media (prefers-reduced-motion:no-preference){.card{transition:transform .12s ease}.card:active{transform:scale(.98)}.setc>summary::after{transition:transform .15s}}
+@media (prefers-reduced-motion:reduce){#view .tools{transition:none}}
+:root{--r:12px;--gap:6px}
