@@ -266,3 +266,10 @@ VERSIONE 2.16 (cartelle dal telefono, ricerca in tutto)
 - La ricerca con la lente trova ora anche i modelli e i manichini, in gruppi separati.
 - Se sul PC (o su Drive) sposti un file in un'altra cartella, il telefono lo segue alla prossima sincronizzazione, a meno che tu l'abbia già spostato qui.
 - Correzione: dal menu del progetto, «Rinomina» ed «Elimina» non completavano l'azione (i pulsanti Salva e Elimina non rispondevano). Ora funzionano.
+
+VERSIONE 2.17 (restare collegati a Google, impostazioni riordinate)
+-------------------------------------------------------------------
+- L'app ricorda il tuo account Google. Quando il permesso scade (circa ogni ora, lo decide Google) l'app lo rinnova da sola in silenzio; se Google vuole un tuo tocco compare il pulsante «Riprendi» invece di rimandarti al login da capo.
+- Limite: senza un server Google non permette di restare collegati per sempre; con questo sistema devi toccare di rado, non mai.
+- Impostazioni → Google Drive: «Cambia account» (ti fa scegliere un altro account Google) ed «Esci» (dimentica l'account e revoca il permesso).
+- Impostazioni riordinate: in alto la scheda dell'account con «Sincronizza ora»; sotto quattro sezioni che si aprono con un tocco: Aspetto (lingua, tema, testo, colore con pallini, alto contrasto), Google Drive, Dati e copie di sicurezza, Guida e informazioni. Ne resta aperta una sola alla volta.
