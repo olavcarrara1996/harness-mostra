@@ -196,3 +196,4 @@ input[type=checkbox],input[type=radio]{width:22px;height:22px;min-height:0;paddi
 @media (prefers-reduced-motion:no-preference){.card{transition:transform .12s ease}.card:active{transform:scale(.98)}.setc>summary::after{transition:transform .15s}}
 @media (prefers-reduced-motion:reduce){#view .tools{transition:none}}
 :root{--r:12px;--gap:6px}
+.prow .racts{display:flex;gap:6px;flex:none;margin-left:auto}.prow .racts button{width:40px;height:40px;padding:0;border-radius:12px;font-size:16px;background:var(--card2);border:1px solid var(--line)}

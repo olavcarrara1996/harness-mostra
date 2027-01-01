@@ -284,3 +284,10 @@ VERSIONE 2.19 (schede più chiare, visore più libero)
 - Sulle schede dei progetti: sotto il nome compare una pillola con lo stato della prova (Provato, Da correggere…) e il nome del cliente è in grassetto.
 - Nel visore 3D la barra degli strumenti si abbassa e si fa trasparente mentre ruoti con il dito e torna appena lo alzi.
 - Piccole animazioni (pressione sulle schede, apertura delle sezioni delle Impostazioni): spente se sul telefono hai «Riduci animazioni».
+
+VERSIONE 2.20 (buchi trasparenti)
+---------------------------------
+- Dentro agli anelli e alle fibbie non si vede più un disco bianco pieno: i buchi sono trasparenti (si vede il fondo o il manichino dietro). Vale anche per i modelli già salvati sul telefono.
+- Manichini fatti sul telefono (persone con misure): nell'elenco «Manichini» hanno i pulsanti ✏ (cambia le misure) e 🗑 (elimina, con conferma); la pressione lunga apre lo stesso menu. Nel visore 3D del manichino, il menu ⋯ ha «Cambia le misure» ed «Elimina manichino».
+- Sul PC, all'avvio (e con «Leggi le note del telefono») questi manichini entrano nella libreria File → Manichino.
+- Sfondo del visore 3D: di serie ora è un grafite (non più quasi nero), così l'harness nero si legge meglio; il pavimento sfumato è un po' più chiaro. Dal menu ⋯ → «Sfondo» si cambia a rotazione: grafite, grigio chiaro, bianco, nero.
