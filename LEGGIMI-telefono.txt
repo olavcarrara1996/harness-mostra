@@ -292,6 +292,11 @@ VERSIONE 2.20 (buchi trasparenti)
 - Sul PC, all'avvio (e con «Leggi le note del telefono») questi manichini entrano nella libreria File → Manichino.
 - Sfondo del visore 3D: di serie ora è un grafite (non più quasi nero), così l'harness nero si legge meglio; il pavimento sfumato è un po' più chiaro. Dal menu ⋯ → «Sfondo» si cambia a rotazione: grafite, grigio chiaro, bianco, nero.
 
+VERSIONE 2.26 (anca più morbida, libellula trans)
+- Il passaggio tra busto e cosce del manichino è ancora più sfumato.
+- Nella scheda di ogni persona c'è «Icona libellula»: neutra, maschio (azzurra), femmina (rosa) o trans (blu e rosa).
+  I manichini del PC con la casella «Libellula blu e rosa» la mostrano già così.
+
 VERSIONE 2.25 (luce da studio, tocco sul pezzo, schede grandi, sfondo blu notte, niente manichino di serie, corpo senza linea di stacco)
 --------------------------------------------------------------
 - Visore 3D con due luci in più (una di contorno e una calda): l'harness nero si stacca meglio dal fondo. Nel menu ⋯ → «Sfondo» c'è anche «Studio» (sfumato); lo sfondo scelto resta salvato.
