@@ -202,3 +202,7 @@ input[type=checkbox],input[type=radio]{width:22px;height:22px;min-height:0;paddi
 /* 2.21: schede dei progetti in una colonna (grandi) o tre (compatte); di serie due */
 body[data-cards="1"] .cards{grid-template-columns:1fr}body[data-cards="1"] .card .th{aspect-ratio:4/3}
 body[data-cards="3"] .cards{grid-template-columns:repeat(3,1fr);gap:8px}body[data-cards="3"] .card .nm{font-size:13px;padding:6px 8px 2px}body[data-cards="3"] .card .sb{font-size:11px;padding:0 8px 8px}body[data-cards="3"] .card .chipRow{display:none}body[data-cards="3"] .card .th .badge{display:none}
+
+.fad{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:baseline}.fad-todo{background:#8d8d93}.fad-wip{background:#c9a24d}.fad-done{background:#6fb38a}.fad-sent{background:#6f9bd6}
+.chip.fac-wip{border-color:#c9a24d88}.chip.fac-done{border-color:#6fb38a88}.chip.fac-sent{border-color:#6f9bd688}
+#faF button{display:inline-flex;align-items:center}

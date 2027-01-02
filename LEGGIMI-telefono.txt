@@ -292,6 +292,14 @@ VERSIONE 2.20 (buchi trasparenti)
 - Sul PC, all'avvio (e con «Leggi le note del telefono») questi manichini entrano nella libreria File → Manichino.
 - Sfondo del visore 3D: di serie ora è un grafite (non più quasi nero), così l'harness nero si legge meglio; il pavimento sfumato è un po' più chiaro. Dal menu ⋯ → «Sfondo» si cambia a rotazione: grafite, grigio chiaro, bianco, nero.
 
+VERSIONE 2.28 (misurino, confronto, fasi, sfondo col tema)
+- Misura (area Prova): tocca due punti del modello e legge i centimetri in linea retta.
+- Altro → «Confronta con…»: un altro modello sovrapposto in trasparenza o affiancato; la stessa voce lo termina.
+- Fase dei progetti: tieni premuto un progetto → «Fase» (Da fare, In corso, Finito, Consegnato). Compare sulla scheda e si può filtrare.
+- Lo sfondo del visore di serie segue il tema chiaro o scuro (l'ultima voce del cambio sfondo, «Segue il tema»).
+- Doppio tocco sul modello: ingrandisce il punto; sullo sfondo: inquadra tutto.
+- La punta del bacino tra le cosce è più corta. «Sesso» nella scheda persona (l'icona libellula).
+
 VERSIONE 2.27 (anca senza linea)
 - Sul manichino la linea chiara tra busto e cosce non si vede più: davanti e dietro il passaggio è morbido.
 
