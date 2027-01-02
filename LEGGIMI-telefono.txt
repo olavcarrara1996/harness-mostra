@@ -292,11 +292,11 @@ VERSIONE 2.20 (buchi trasparenti)
 - Sul PC, all'avvio (e con «Leggi le note del telefono») questi manichini entrano nella libreria File → Manichino.
 - Sfondo del visore 3D: di serie ora è un grafite (non più quasi nero), così l'harness nero si legge meglio; il pavimento sfumato è un po' più chiaro. Dal menu ⋯ → «Sfondo» si cambia a rotazione: grafite, grigio chiaro, bianco, nero.
 
-VERSIONE 2.23 (luce da studio, tocco sul pezzo, schede grandi, sfondo blu notte, cucitura del fianco, niente manichino di serie)
+VERSIONE 2.24 (luce da studio, tocco sul pezzo, schede grandi, sfondo blu notte, niente manichino di serie, corpo senza linea di stacco)
 --------------------------------------------------------------
 - Visore 3D con due luci in più (una di contorno e una calda): l'harness nero si stacca meglio dal fondo. Nel menu ⋯ → «Sfondo» c'è anche «Studio» (sfumato); lo sfondo scelto resta salvato.
 - Tocca un pezzo nel visore: si illumina e compare un'etichetta con tipo, larghezza, lunghezza e spessore (sparisce da sola dopo qualche secondo, o toccando altrove; il doppio tocco adatta la vista). I modelli vecchi mostrano un testo generico finché non li esporti di nuovo dal PC 9.49.
 - Sfondo: aggiunto «Blu notte» (ultima voce del ciclo ⋯ → Sfondo), un blu scuro come nelle prime versioni.
 - Elenco progetti: di serie due colonne con miniature grandi. In Impostazioni → «Schede dei progetti»: una colonna grande, due, o tre compatte.
 - Aprendo un modello il manichino non c'è più di serie: si accende col pulsante «Manichino» (aprendo un manichino da solo resta, ovviamente, acceso).
-- Manichino con misure: la linea tra fianco e coscia (un bordo a strappo quando la coscia era molto più grande del fianco) ora è pulita.
+- Manichino con misure: busto e gambe ora sono uniti davvero (il bordo del busto si adagia sulla superficie della coscia), così tra fianco e coscia non c'è più la linea di stacco né il bordo a strappo; l'ombreggiatura è continua.
